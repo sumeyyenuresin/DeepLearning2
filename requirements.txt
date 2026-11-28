@@ -1,0 +1,11 @@
+tensorflow
+keras
+opencv-python
+numpy
+scikit-learn
+matplotlib
+seaborn
+Pillow
+mss
+keyboard
+pyautogui
