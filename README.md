@@ -9,6 +9,7 @@ Kendi topladığım verilerle eğittiğim modellerden R-CNN, YOLO ve SSD gibi ne
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&logoColor=white)
 ![Keras](https://img.shields.io/badge/Keras-D00000?logo=keras&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white)
+[![syntax check](https://github.com/sumeyyenuresin/DeepLearning2/actions/workflows/syntax.yml/badge.svg)](https://github.com/sumeyyenuresin/DeepLearning2/actions/workflows/syntax.yml)
 
 ## 🎮 Projeler — [`evrisimselSinirAglari`](evrisimselSinirAglari)
 
